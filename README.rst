@@ -53,9 +53,9 @@ Connection settings
    * - Enable Custom Cipher Proposals
      - yes
    * - IKE
-     - aes256-sha256-ecp256
+     - aes256-sha512-ecp384
    * - ESP
-     - aes256-sha256
+     - aes256-sha512
 
 KDE
 ---
